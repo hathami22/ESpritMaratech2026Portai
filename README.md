@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# ESpritMaratech2026Portai
 
-# Run and deploy your AI Studio app
+A web application developed for the ESprit Maratech 2026 project using modern frontend technologies.
 
-This contains everything you need to run your app locally.
+## 📌 Description
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+This project is a portal platform created as part of the ESprit Maratech 2026 initiative. It provides an interactive web interface for managing data, users, and activities through a modern and responsive design.
 
-## Run Locally
+The application is built with React, TypeScript, and Vite to ensure high performance and maintainability.
 
-**Prerequisites:**  Node.js
+## 🚀 Technologies Used
 
+- React
+- TypeScript
+- Vite
+- Node.js
+- HTML / CSS
+- JSON Configuration
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📁 Project Structure
+
